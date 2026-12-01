@@ -2,16 +2,24 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Redirecionando para o Grupo...</title>
-  <meta http-equiv="refresh" content="0; url=https://chat.whatsapp.com/E4C3kHV2WLc3kESqcTQHNF">
-  <script>
-    window.location.replace("https://chat.whatsapp.com/E4C3kHV2WLc3kESqcTQHNF");
-  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acesso VIP</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; padding-top: 80px; background-color: #f9f9f9; color: #333; }
+    .btn { display: inline-block; margin-top: 20px; padding: 15px 30px; background-color: #25D366; color: white; text-decoration: none; font-weight: bold; border-radius: 8px; font-size: 16px; }
+  </style>
 </head>
 <body>
-  <p style="font-family: sans-serif; text-align: center; margin-top: 50px;">
-    Abrindo o WhatsApp... Se não abrir automaticamente, 
-    <a href="https://chat.whatsapp.com/E4C3kHV2WLc3kESqcTQHNF">clique aqui</a>.
-  </p>
+  <h2>Preparando seu acesso exclusivo...</h2>
+  <p>Aguarde um instante enquanto liberamos sua entrada.</p>
+  <a id="link-acesso" class="btn" href="#">Entrar Agora</a>
+
+  <script>
+    var destino = atob("aHR0cHM6Ly9jaGF0LndoYXRzYXBwLmNvbS9FNEMza0hWMldMYzNrRVNxY1RRSE5G");
+    document.getElementById("link-acesso").href = destino;
+    setTimeout(function() {
+      window.location.replace(destino);
+    }, 800);
+  </script>
 </body>
 </html>
